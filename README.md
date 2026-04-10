@@ -19,5 +19,5 @@ Besides the base evaluation on a test dataset, we also recorded the model perfor
 
 
 # Virtual Reality Motion Dataset
-The VR Motion Dataset we used for training and testing can be found in the repository
+The VR Motion Dataset we used for training and testing can be found in the following google drive link: [Latency Compensation VR Motion Dataset](https://drive.google.com/drive/folders/1lGwflfAsQydhsdcNpoC2tKGolsYZwjG_?usp=drive_link)
 
